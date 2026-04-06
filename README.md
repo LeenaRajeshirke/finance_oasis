@@ -1,70 +1,66 @@
-# Getting Started with Create React App
+# Finance Oasis
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A web-based finance management application designed to help users track, manage, and analyze their income and expenses efficiently through a clean and structured interface.
 
-## Available Scripts
+## Setup Instructions
 
-In the project directory, you can run:
+### Clone the repository
 
-### `npm start`
+git clone https://github.com/LeenaRajeshirke/finance_oasis.git
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Navigate to the project directory
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+cd finance_oasis
 
-### `npm test`
+### Install dependencies
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+npm install
 
-### `npm run build`
+### Open in browser
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+[The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!](http://localhost:3000)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Project Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+project-folder/
+│── public/              # Static assets
+│── src/
+│   ├── components/      # Reusable UI components (cards, charts, navbar)
+│   ├── pages/           # Dashboard and transaction pages
+│   ├── context/         # Global state management
+│   ├── assets/          # Icons and images
+│   ├── styles/          # Styling files
+│   ├── App.js           # Root component
+│   └── index.js         # Entry point
+│── package.json         # Project configuration
+│── README.md            # Documentation
 
-### `npm run eject`
+## Approach
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Structured the application to manage financial data in a clear and organized manner.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Designed a responsive dashboard for easy tracking of income and expenses.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Used reusable components to maintain consistency across the application.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Implemented state management for real-time data updates.
 
-## Learn More
+Ensured scalability for future enhancements.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Features
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Track income and expenses
 
-### Code Splitting
+Dashboard with financial overview
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Responsive and clean user interface
 
-### Analyzing the Bundle Size
+Real-time data updates
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Reusable and scalable components
 
-### Making a Progressive Web App
+Data visualization using charts
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Deployment link
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
