@@ -3,7 +3,27 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --surface-hover: #F1F5F9;
+    --border: #E2E8F0;
+    --text-main: #0F172A;
+    --text-muted: #64748B;
+  }
+
+  .dark {
+    --bg: #0B1120;
+    --surface: #1E293B;
+    --surface-hover: #334155;
+    --border: #334155;
+    --text-main: #F8FAFC;
+    --text-muted: #94A3B8;
+  }
+
   body {
-    @apply bg-app-bg text-app-textMain font-sans antialiased m-0 p-0;
+    background-color: var(--bg);
+    color: var(--text-main);
+    @apply font-sans antialiased m-0 p-0 transition-colors duration-200;
   }
 }

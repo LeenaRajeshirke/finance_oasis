@@ -1,18 +1,27 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ["./src/**/*.{js,jsx,ts,tsx}"],
+  darkMode: 'class', // Enable class-based dark mode
   theme: {
     extend: {
       colors: {
         app: {
-          bg: "#0B1120", // Very dark navy
-          surface: "#1E293B", // Lighter slate for cards
-          surfaceHover: "#334155",
-          primary: "#10B981", // Emerald Green
+          bg: "var(--bg)",
+          surface: "var(--surface)",
+          surfaceHover: "var(--surface-hover)",
+          border: "var(--border)",
+          textMain: "var(--text-main)",
+          textMuted: "var(--text-muted)",
+          primary: "#10B981", // Emerald/Teal primary
           primaryHover: "#059669",
-          danger: "#EF4444",
-          textMain: "#F8FAFC", // Bright white/gray for high visibility!
-          textMuted: "#94A3B8", // Lighter gray for secondary text
+          danger: "#EF4444", 
+          dangerHover: "#DC2828",
+          warning: "#F59E0B",
+          chart1: "#3B82F6", // Blue
+          chart2: "#8B5CF6", // Purple
+          chart3: "#F97316", // Orange
+          chart4: "#14B8A6", // Teal
+          chart5: "#EAB308", // Yellow
         },
       },
       fontFamily: {
