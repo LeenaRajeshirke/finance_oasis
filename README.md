@@ -64,3 +64,5 @@ Data visualization using charts
 
 ### Deployment link
 
+finance-oasiss.netlify.app
+
